@@ -3,15 +3,16 @@ ci:
 
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.10
+    rev: v0.17.6
     hooks:
       - id: ruff-check
       - id: ruff-format
         args: ["--check", "--diff"]
-  - repo: local
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.12
+    hooks:
+      - id: uv-lock
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: v1.0.0
     hooks:
       - id: ty
-        name: ty check
-        entry: uv run ty check
-        language: python
-        types_or: [python]

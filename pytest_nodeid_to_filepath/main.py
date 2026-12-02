@@ -73,7 +73,7 @@ def get_filepath(
 
 
 def mirror_path_to_directory(filepath: Path, directory: Path) -> Path:
-    """Find common parents between given dir and file pathA and remove them.
+    """Find common parents between given dir and file path and remove them.
 
     Both paths are expected to be relative to pytest root.
     """
