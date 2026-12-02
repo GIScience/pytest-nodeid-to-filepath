@@ -136,7 +136,7 @@ def test_with_a_long_name_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 @pytest.mark.parametrize("_", ["a" * (get_filename_limit() + 1)])
 def test_with_too_long_parameter_name(_: str):
     path = get_filepath()
-    assert path.name == "test_main.py--test_with_too_long_parameter_name[2960995929]"
+    assert path.name == "test_main.py--test_with_too_long_parameter_name[_0]"
     assert path.parent.name == "tests"
 
 
