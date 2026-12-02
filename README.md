@@ -25,6 +25,7 @@ uv add pytest-nodeid-to-filepath
 ```python
 from pytest_nodeid_to_filepath import get_filepath
 
+
 def test_basic():
     path = get_filepath(extension=".txt")
     assert path.name == "test_main.py--test_basic.txt"
@@ -39,8 +40,10 @@ Parameter are be part of the filename as plain text or as hash.
 import pytest
 from pytest_nodeid_to_filepath import get_filepath
 
+
 class Mydataclass:
     foo: str = "bar"
+
 
 @pytest.mark.parametrize("number_as_string", ("one", "two"))
 @pytest.mark.parametrize("number_as_int", (1, 2))
