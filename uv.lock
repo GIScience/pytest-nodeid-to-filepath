@@ -1,6 +1,6 @@
 version = 1
 revision = 5
-requires-python = ">=3.11, <3.15"
+requires-python = ">=3.11, <3.16"
 
 [[package]]
 name = "colorama"
@@ -139,7 +139,7 @@ dev = [
     { name = "prek", specifier = ">=0.3.8" },
     { name = "pytest-markdown-docs", specifier = ">=0.9.2" },
     { name = "ruff", specifier = ">=0.15.10" },
-    { name = "ty", specifier = ">=0.0.29" },
+    { name = "ty", specifier = ">=1.0.0" },
 ]
 
 [[package]]
